@@ -1,0 +1,5 @@
+{
+  "name": "HireSync - AI Career Matchmaker",
+  "description": "An intelligent career tool that analyzes job descriptions against your profile, provides a match rating, generates ATS-optimized resumes, and suggests LinkedIn networking strategies.",
+  "requestFramePermissions": []
+}
